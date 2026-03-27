@@ -1,0 +1,5 @@
+{
+  "name": "Quản lý xoay vòng vốn",
+  "description": "Hệ thống quản lý dây vốn (hụi) chuyên nghiệp với phân quyền Admin, Manager và Member, tích hợp đấu giá và theo dõi đóng tiền.",
+  "requestFramePermissions": []
+}
